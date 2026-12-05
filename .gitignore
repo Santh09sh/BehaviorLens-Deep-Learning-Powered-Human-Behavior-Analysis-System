@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# Model weights
+models/*
+!models/.gitkeep
+
+# User media, processed data & outputs
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+data/uploads/
+data/samples/*
+!data/samples/.gitkeep
+!data/samples/README.md
+artifacts/*
+!artifacts/.gitkeep
+
+# Local SQLite databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
